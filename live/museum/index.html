@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#111111" />
+  <title>Museum of Alternate Realities</title>
+  <meta name="description" content="An AR and VR museum. Step into Underwater Depths, Signal Garden, and Lantern Passage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to main content</a>
+  <div class="top-loader" id="top-loader" aria-hidden="true" role="presentation">
+    <div class="top-loader__bar"></div>
+  </div>
+  <!-- Top bar: brand left, desktop nav + single pill CTA right -->
+  <a class="portfolio-bar" href="../../index.html#featured"><svg class="portfolio-bar__arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.25 3.25 5.5 8l4.75 4.75M5.75 8H13.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back to portfolio</span></a>
+  <header class="topbar" id="site-header">
+    <div class="topbar__left">
+      <a class="brand" href="#/home" data-nav aria-label="Museum of Alternate Realities">
+        <span class="logo logo--horizontal">
+          <span class="logo__mark" aria-hidden="true">
+            <span class="logo__mark-art">
+              <img class="logo__facet logo__facet--left" src="assets/logo/facet-sm-left.svg" alt="" width="65" height="146">
+              <img class="logo__facet logo__facet--right" src="assets/logo/facet-sm-right.svg" alt="" width="67" height="146">
+              <img class="logo__facet logo__facet--center" src="assets/logo/facet-sm-center.svg" alt="" width="81" height="146">
+              <img class="logo__facet logo__facet--top" src="assets/logo/facet-sm-top.svg" alt="" width="44" height="26">
+            </span>
+          </span>
+          <span class="logo__name">
+            <span>Museum</span>
+            <span>of Alternate</span>
+            <span>Realities</span>
+          </span>
+        </span>
+      </a>
+    </div>
+    <nav class="topnav" aria-label="Primary">
+      <a class="topnav__link" href="#/exhibitions" data-nav>Realities</a>
+      <a class="topnav__link" href="#/events" data-nav>Events</a>
+      <a class="topnav__link" href="#/tickets" data-nav>Tickets</a>
+      <a class="topnav__link" href="#/map" data-nav>Map</a>
+      <a class="topnav__link" href="process.html">Process work</a>
+    </nav>
+    <div class="topbar__actions">
+      <a class="topbar__signin" href="#/profile" data-nav id="topbar-signin">Sign in</a>
+      <a class="topbar__signin topbar__signup" href="#/profile" data-nav id="topbar-signup">Sign up</a>
+      <span class="topbar__greeting" id="topbar-greeting" hidden>Hello</span>
+      <button type="button" class="topbar__menu" id="topbar-menu" aria-label="Open account menu" aria-expanded="false" aria-controls="account-drawer-panel" hidden>
+        <span class="topbar__menu-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- View container: the router renders into this -->
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="site-footer__logo" href="#/home" data-nav aria-label="Museum of Alternate Realities">
+            <span class="logo logo--stacked">
+              <span class="logo__mark" aria-hidden="true">
+                <span class="logo__mark-art">
+                  <img class="logo__facet logo__facet--left" src="assets/logo/facet-lg-left.svg" alt="" width="195" height="439">
+                  <img class="logo__facet logo__facet--right" src="assets/logo/facet-lg-right.svg" alt="" width="201" height="439">
+                  <img class="logo__facet logo__facet--center" src="assets/logo/facet-lg-center.svg" alt="" width="254" height="439">
+                  <img class="logo__facet logo__facet--top" src="assets/logo/facet-lg-top.svg" alt="" width="132" height="79">
+                </span>
+              </span>
+              <span class="logo__name">Museum of Alternate Realities</span>
+            </span>
+          </a>
+        </div>
+        <nav class="site-footer__col" aria-label="Explore">
+          <h2 class="site-footer__heading">Explore</h2>
+          <a href="#/home" data-nav>Home</a>
+          <a href="#/exhibitions" data-nav>Realities</a>
+          <a href="#/events" data-nav>Events</a>
+          <a href="#/map" data-nav>Map</a>
+          <a href="#/tickets" data-nav>Tickets</a>
+          <a href="#/profile" data-nav>Account</a>
+        </nav>
+        <nav class="site-footer__col" aria-label="Organizations">
+          <h2 class="site-footer__heading">Organizations</h2>
+          <a href="#/events" data-nav>Friends of the Museum</a>
+          <a href="#/events" data-nav>Museum Education</a>
+          <a href="#/exhibitions" data-nav>Curatorial Division</a>
+          <a href="#/home" data-nav>Conservation Lab</a>
+          <a href="#/home" data-nav>Member Council</a>
+        </nav>
+        <nav class="site-footer__col" aria-label="Publishing">
+          <h2 class="site-footer__heading">Publishing</h2>
+          <a href="#/exhibitions" data-nav>Exhibition catalogues</a>
+          <a href="#/exhibitions" data-nav>Reality notes</a>
+          <a href="#/events" data-nav>Events calendar</a>
+          <a href="#/home" data-nav>Press room</a>
+          <a href="#/home" data-nav>Annual report</a>
+        </nav>
+        <nav class="site-footer__col" aria-label="Social media">
+          <h2 class="site-footer__heading">Socials</h2>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram <span class="sr-only">(opens in a new tab)</span></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer">X <span class="sr-only">(opens in a new tab)</span></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook <span class="sr-only">(opens in a new tab)</span></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube <span class="sr-only">(opens in a new tab)</span></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span></a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Museum of Alternate Realities</p>
+        <p>All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile bottom tab bar (app-like) -->
+  <nav class="tabbar" id="site-tabbar" aria-label="Sections">
+    <a class="tabbar__item" href="#/home" data-nav data-route="home">
+      <span class="tabbar__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 10.5 12 4l8 6.5"/>
+          <path d="M6.5 9.5V20h11V9.5"/>
+          <path d="M10 20v-6h4v6"/>
+        </svg>
+      </span>
+      <span class="tabbar__label">Home</span>
+    </a>
+    <a class="tabbar__item" href="#/exhibitions" data-nav data-route="exhibitions">
+      <span class="tabbar__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="6.5"/>
+          <path d="m16 16 4.5 4.5"/>
+        </svg>
+      </span>
+      <span class="tabbar__label">Realities</span>
+    </a>
+    <a class="tabbar__item" href="#/events" data-nav data-route="events">
+      <span class="tabbar__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2"/>
+          <path d="M3.5 9.5h17"/>
+          <path d="M8 3.5v3"/>
+          <path d="M16 3.5v3"/>
+        </svg>
+      </span>
+      <span class="tabbar__label">Events</span>
+    </a>
+    <a class="tabbar__item" href="#/tickets" data-nav data-route="tickets">
+      <span class="tabbar__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 9.5V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5a2 2 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2 2 0 0 0 0-5Z"/>
+          <path d="M9.5 8v8"/>
+        </svg>
+      </span>
+      <span class="tabbar__label">Tickets</span>
+    </a>
+    <a class="tabbar__item" href="#/map" data-nav data-route="map">
+      <span class="tabbar__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/>
+          <circle cx="12" cy="11" r="2.25"/>
+        </svg>
+      </span>
+      <span class="tabbar__label">Map</span>
+    </a>
+  </nav>
+
+  <!-- Modal host (the only elevated component) -->
+  <div class="modal-backdrop" id="modal" data-open="false" role="presentation" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal-panel" tabindex="-1">
+      <div class="modal__header">
+        <h2 class="modal__title display" id="modal-title"></h2>
+        <button class="iconbtn" type="button" id="modal-close" aria-label="Close dialog">&#10005;</button>
+      </div>
+      <div class="modal__body" id="modal-body"></div>
+      <div class="modal__actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Event detail drawer -->
+  <div class="drawer-backdrop" id="event-drawer" data-open="false" role="presentation" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="event-drawer-title" id="event-drawer-panel" tabindex="-1">
+      <div class="drawer__header">
+        <button class="iconbtn" type="button" id="event-drawer-close" aria-label="Close event details">&#10005;</button>
+      </div>
+      <div class="drawer__body" id="event-drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Account side panel -->
+  <div class="drawer-backdrop account-drawer-backdrop" id="account-drawer" data-open="false" role="presentation" aria-hidden="true">
+    <aside class="drawer account-drawer" role="dialog" aria-modal="true" aria-labelledby="account-drawer-title" id="account-drawer-panel" tabindex="-1">
+      <div class="drawer__header">
+        <button class="iconbtn" type="button" id="account-drawer-close" aria-label="Close account menu">&#10005;</button>
+      </div>
+      <div class="drawer__body" id="account-drawer-body"></div>
+    </aside>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-client.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

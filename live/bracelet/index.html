@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silverleaf &amp; Co — Clover</title>
+    <meta
+      name="description"
+      content="Silverleaf &amp; Co. A light sterling silver bracelet of four-leaf clover charms, finished by hand."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=18" />
+  </head>
+  <body>
+    <a class="skip" href="#piece">Skip to the piece</a>
+    <a class="portfolio-bar" href="../../index.html#featured"><svg class="portfolio-bar__arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.25 3.25 5.5 8l4.75 4.75M5.75 8H13.25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back to portfolio</span></a>
+    <header class="nav">
+      <a class="wordmark" href="#piece">silverleaf &amp; co</a>
+      <nav class="nav-links" aria-label="Page">
+        <a href="#piece">The piece</a>
+        <a href="#craft">Craft</a>
+        <a href="#care">Care</a>
+        <a href="process.html">Process work</a>
+      </nav>
+      <button class="bag-button" type="button" aria-controls="bag" aria-expanded="false">
+        Bag
+        <span class="bag-count" data-bag-count aria-hidden="true">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="piece" id="piece" aria-labelledby="product-name">
+        <figure class="stage" data-gallery>
+          <p class="stage-mark" aria-hidden="true">s</p>
+          <div class="stage-slides" tabindex="0" role="group" aria-label="Product photo">
+            <img
+              class="is-shown"
+              src="assets/spin/01.jpg?v=4"
+              alt="Silverleaf &amp; Co Clover bracelet lying in an oval on a soft neutral ground"
+              width="1024"
+              height="576"
+            />
+          </div>
+          <p class="stage-live visually-hidden" data-gallery-live aria-live="polite"></p>
+          <p id="spin-help" class="visually-hidden" aria-hidden="true">
+            Drag sideways, or press the left and right arrow keys, to turn the bracelet.
+          </p>
+          <p class="spin-hint" id="spin-hint">
+            <svg viewBox="0 0 28 14" width="28" height="14" aria-hidden="true">
+              <path
+                d="M9 7H19M9 7 12 4M9 7l3 3M19 7l-3-3M19 7l-3 3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            Drag to turn
+          </p>
+        </figure>
+
+        <div class="buy">
+          <div class="title-lockup">
+            <p class="eyebrow">Hand finished</p>
+            <h1 id="product-name">Clover</h1>
+          </div>
+
+          <div class="price-row">
+            <p class="price">$168</p>
+            <p class="materials">Sterling silver</p>
+          </div>
+
+          <p class="description">
+            A light sterling silver bracelet of four-leaf charms. It sits close
+            to the wrist, quiet in the hand and bright when it turns. Each one
+            is finished by hand and meant to be worn every day.
+          </p>
+
+          <div class="sizes">
+            <p id="size-label">Wrist size</p>
+            <div class="size-options" role="radiogroup" aria-labelledby="size-label">
+              <button class="size" type="button" role="radio" aria-checked="false" tabindex="-1" data-size="15 cm">15 cm</button>
+              <button class="size" type="button" role="radio" aria-checked="true" tabindex="0" data-size="16.5 cm">16.5 cm</button>
+              <button class="size" type="button" role="radio" aria-checked="false" tabindex="-1" data-size="18 cm">18 cm</button>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <button class="add" type="button">Add to bag</button>
+          </div>
+          <p class="status" data-status aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="craft" id="craft" aria-labelledby="craft-title">
+        <div class="section-intro">
+          <p class="eyebrow">Materials</p>
+          <h2 id="craft-title">Sterling silver, finished by hand.</h2>
+        </div>
+        <ul class="notes">
+          <li>
+            <h3>Silver</h3>
+            <p>The chain is solid sterling silver, light enough that the bracelet never pulls.</p>
+          </li>
+          <li>
+            <h3>Clover</h3>
+            <p>Four-leaf charms in the same silver, small and even along the chain.</p>
+          </li>
+          <li>
+            <h3>Finish</h3>
+            <p>Polished by hand, with a small clasp that sits inside the wrist.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="care" id="care" aria-labelledby="care-title">
+        <div class="section-intro">
+          <p class="eyebrow">Keeping it</p>
+          <h2 id="care-title">Last thing on, first thing off.</h2>
+        </div>
+        <p class="care-copy">
+          Perfume and water tarnish silver over time. Put the bracelet on after
+          your day is dressed, and keep it in its pouch when you are not wearing
+          it. A soft cloth is enough.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Complimentary shipping · packed in a cotton pouch</p>
+      <p>Silverleaf &amp; Co</p>
+    </footer>
+
+    <aside class="drawer" id="bag" hidden>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+        <div class="drawer-head">
+          <h2 id="bag-title">Your bag</h2>
+          <button class="close" type="button" data-close-bag>Close</button>
+        </div>
+        <p class="drawer-empty" data-empty>Your bag is empty.</p>
+        <ul class="drawer-list" data-bag-list></ul>
+        <p class="drawer-total" data-total></p>
+      </div>
+    </aside>
+
+    <script src="app.js?v=18"></script>
+  </body>
+</html>

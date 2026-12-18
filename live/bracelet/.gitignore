@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.py
+*.txt
+_preview*
+JewleryShot*
+assets/lineup.jpg

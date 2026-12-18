@@ -1,0 +1,14 @@
+{
+  "name": "museum-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Museum of Art, History & Science — visitor companion (static site)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "npx --yes serve .",
+    "dev": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
