@@ -8,7 +8,7 @@ if (treeLoop) {
   const sources = numbers.map(
     (n) => `../assets/illustration/trees/treenew${n}.png`
   );
-  const hold = 100;
+  const hold = 150;
 
   Promise.all(
     sources.map((src) => {
