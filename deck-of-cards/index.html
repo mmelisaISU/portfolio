@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Queen's Court — Melisa Mrzljak</title>
+    <meta name="description" content="Graphic design" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="../scripts/theme.js?v=2"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Texturina:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/main.css?v=144" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-bar">
+        <button class="logo" type="button">Melisa Mrzljak</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#featured">Recent work</a></li>
+            <li><a href="../index.html#more">More</a></li>
+            <li><a href="../illustration/index.html">Illustration/Scenes</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="deck-stage">
+      <div class="deck-cast" aria-hidden="true">
+        <div class="deck-cast__queen">
+          <img class="deck-cast__figure deck-cast__figure--queen" src="../assets/deck-cast/queen.png?v=8" alt="" />
+          <img class="deck-suit deck-suit--a" src="../assets/deck-cast/spade.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--b" src="../assets/deck-cast/diamond.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--c" src="../assets/deck-cast/heart.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--d" src="../assets/deck-cast/club.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--e" src="../assets/deck-cast/heart.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--f" src="../assets/deck-cast/spade.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--g" src="../assets/deck-cast/diamond.png?v=1" alt="" />
+          <img class="deck-suit deck-suit--h" src="../assets/deck-cast/club.png?v=1" alt="" />
+        </div>
+        <img class="deck-cast__figure deck-cast__figure--joker" src="../assets/deck-cast/joker.png?v=8" alt="" />
+        <img class="deck-cast__figure deck-cast__figure--king" src="../assets/deck-cast/king.png?v=8" alt="" />
+      </div>
+      <a class="back-link deck-stage__back" href="../index.html#featured">← Back to projects</a>
+      <h1 class="deck-stage__title">The Queen's Court</h1>
+      <p class="deck-stage__hint" data-deck-hint>Click the top card</p>
+      <div class="deck-table">
+        <div class="card-piles" data-deck></div>
+        <button class="deck-restack" type="button" data-deck-restack>Restack</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bar">
+        <p>Melisa Mrzljak</p>
+        <p>Portfolio</p>
+      </div>
+    </footer>
+    <script src="../scripts/main.js?v=5"></script>
+    <script src="../scripts/deck.js?v=11"></script>
+  </body>
+</html>
