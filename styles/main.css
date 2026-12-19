@@ -1799,8 +1799,8 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   .deck-suit--h { left: -16%; top: 26%; height: 7%; }
   .deck-suit--b { left: -12%; top: 50%; height: 8%; }
   .deck-suit--c { left: -16%; top: 72%; height: 11%; }
-  .deck-suit--e { left: calc(74vw - 6.25rem); top: -6%; height: 7%; }
-  .deck-suit--d { left: calc(76vw - 6.25rem); top: 16%; height: 9%; }
+  .deck-suit--e { left: calc(100vw - 6.25rem - 28rem); top: 2%; height: 7%; }
+  .deck-suit--d { left: calc(100vw - 6.25rem - 25.5rem); top: 18%; height: 9%; }
   .deck-suit--g { left: calc(80vw - 6.25rem); top: 64%; height: 9%; }
   .deck-suit--f { left: calc(76vw - 6.25rem); top: 78%; height: 8%; }
 }
