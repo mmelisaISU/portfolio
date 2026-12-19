@@ -2084,64 +2084,13 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   border-radius: inherit;
   pointer-events: none;
   opacity: 0;
-  mix-blend-mode: normal;
-  background:
-    radial-gradient(
-      72% 58% at var(--shine-x, 50%) var(--shine-y, 42%),
-      rgba(255, 255, 255, 0.42) 0%,
-      rgba(236, 246, 255, 0.2) 18%,
-      rgba(186, 226, 255, 0.12) 32%,
-      rgba(255, 214, 236, 0.1) 44%,
-      transparent 62%
-    ),
-    linear-gradient(
-      var(--shine-angle, 118deg),
-      transparent 32%,
-      rgba(150, 214, 255, 0.1) 46%,
-      rgba(255, 255, 255, 0.28) 50%,
-      rgba(255, 186, 220, 0.1) 54%,
-      transparent 68%
-    ),
-    url("../assets/deck/sparkle.svg?v=2");
-  background-size: 100% 100%, 190% 190%, 118px 118px;
-  background-position: center, var(--shine-x, 50%) var(--shine-y, 50%), 0 0;
-  background-repeat: no-repeat, no-repeat, repeat;
-  transition: opacity 0.28s ease;
-}
-
-.playing-card__shine::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
   background: url("../assets/deck/sparkle.svg?v=2");
   background-size: 118px 118px;
-  opacity: 0;
-  -webkit-mask-image: radial-gradient(
-    circle at var(--shine-x, 50%) var(--shine-y, 42%),
-    #000 0%,
-    rgba(0, 0, 0, 0.55) 22%,
-    transparent 52%
-  );
-  mask-image: radial-gradient(
-    circle at var(--shine-x, 50%) var(--shine-y, 42%),
-    #000 0%,
-    rgba(0, 0, 0, 0.55) 22%,
-    transparent 52%
-  );
-  transition: opacity 0.28s ease;
+  background-repeat: repeat;
 }
 
 .playing-card.is-flipped .playing-card__shine {
-  opacity: 0.42;
-}
-
-.playing-card.is-flipped.is-shining .playing-card__shine {
-  opacity: 0.78;
-}
-
-.playing-card.is-flipped.is-shining .playing-card__shine::after {
-  opacity: 0.95;
+  opacity: 0.72;
 }
 
 .deck-restack {
