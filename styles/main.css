@@ -2071,6 +2071,12 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   gap: 1.25rem;
 }
 
+.deck-photos__note {
+  margin: 0;
+  color: #3f3f3f;
+  font-style: italic;
+}
+
 .deck-photos img {
   display: block;
   width: 100%;
@@ -2080,6 +2086,10 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
 
 html[data-theme="dark"] .deck-photos {
   background: #161616;
+}
+
+html[data-theme="dark"] .deck-photos__note {
+  color: #d4d0c8;
 }
 
 html[data-theme="dark"] .deck-stage {
