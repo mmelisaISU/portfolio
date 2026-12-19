@@ -515,6 +515,12 @@ h2 {
   object-position: center;
 }
 
+.game-intro {
+  max-width: 40rem;
+  margin: 1rem 0 0;
+  color: #3f3f3f;
+}
+
 .game-photos {
   display: grid;
   gap: 1.25rem;
@@ -1474,7 +1480,8 @@ html[data-theme="dark"] .detail-label,
 html[data-theme="dark"] .site-footer,
 html[data-theme="dark"] .back-link,
 html[data-theme="dark"] .case-section p,
-html[data-theme="dark"] .media-caption {
+html[data-theme="dark"] .media-caption,
+html[data-theme="dark"] .game-intro {
   color: #b7b3ab;
 }
 
