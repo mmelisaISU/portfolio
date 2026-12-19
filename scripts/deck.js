@@ -105,6 +105,7 @@ if (root) {
       card.innerHTML = `<span class="playing-card__inner">
         <img class="playing-card__back" src="../assets/deck-back.png" alt="" draggable="false" />
         <img class="playing-card__face" src="../assets/deck/${file}" alt="${label}" width="240" height="336" draggable="false" />
+        <span class="playing-card__shine" aria-hidden="true"></span>
       </span>`;
       root.appendChild(card);
     });
@@ -139,9 +140,26 @@ if (root) {
 
   const dealtCards = () => [...root.querySelectorAll(".playing-card.is-dealt")];
 
+  const clearShine = (card) => {
+    card.classList.remove("is-shining");
+  };
+
+  const setShine = (card, clientX, clientY) => {
+    if (!card.classList.contains("is-flipped")) return;
+    const rect = card.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const x = Math.max(0, Math.min(100, ((clientX - rect.left) / rect.width) * 100));
+    const y = Math.max(0, Math.min(100, ((clientY - rect.top) / rect.height) * 100));
+    card.style.setProperty("--shine-x", `${x}%`);
+    card.style.setProperty("--shine-y", `${y}%`);
+    card.style.setProperty("--shine-angle", `${118 + (x - 50) * 0.35}deg`);
+    card.classList.add("is-shining");
+  };
+
   const clearInspect = () => {
     dealtCards().forEach((card) => {
       card.classList.remove("is-inspected");
+      clearShine(card);
       card.style.setProperty("--nudge-x", "0px");
       card.style.setProperty("--nudge-y", "0px");
       card.style.setProperty("--pop", "1");
@@ -222,6 +240,7 @@ if (root) {
     const py = (clientY - rect.top) / rect.height - 0.5;
     card.style.setProperty("--tilt-y", `${Math.max(-1, Math.min(1, px)) * 18}deg`);
     card.style.setProperty("--tilt-x", `${Math.max(-1, Math.min(1, py)) * -14}deg`);
+    setShine(card, clientX, clientY);
     if (hint) hint.textContent = card.dataset.label;
   };
 
@@ -256,9 +275,15 @@ if (root) {
   );
 
   document.addEventListener("pointermove", (event) => {
-    if (!holding) return;
     const hit = document.elementFromPoint(event.clientX, event.clientY);
-    const card = hit?.closest?.(".playing-card.is-dealt");
+    const card = hit?.closest?.(".playing-card.is-dealt.is-flipped");
+    if (!holding) {
+      dealtCards().forEach((dealt) => {
+        if (dealt !== card) clearShine(dealt);
+      });
+      if (card) setShine(card, event.clientX, event.clientY);
+      return;
+    }
     if (!card) {
       if (root.querySelector(".is-inspected")) clearInspect();
       return;
@@ -307,7 +332,7 @@ if (root) {
     ordered.forEach((card, index) => {
       card.getAnimations().forEach((item) => item.cancel());
       card.querySelector(".playing-card__inner")?.getAnimations().forEach((item) => item.cancel());
-      card.classList.remove("is-flipped", "is-dealt", "is-dealing", "is-turning", "is-inspected");
+      card.classList.remove("is-flipped", "is-dealt", "is-dealing", "is-turning", "is-inspected", "is-shining");
       card.dataset.order = String(index);
       card.style.transition = "";
       root.appendChild(card);

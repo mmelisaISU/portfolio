@@ -2077,6 +2077,52 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   opacity: 0;
 }
 
+.playing-card__shine {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: normal;
+  background:
+    radial-gradient(
+      72% 58% at var(--shine-x, 50%) var(--shine-y, 42%),
+      rgba(255, 255, 255, 0.55) 0%,
+      rgba(236, 246, 255, 0.28) 18%,
+      rgba(186, 226, 255, 0.16) 32%,
+      rgba(255, 214, 236, 0.12) 44%,
+      transparent 62%
+    ),
+    linear-gradient(
+      var(--shine-angle, 118deg),
+      transparent 30%,
+      rgba(150, 214, 255, 0.16) 45%,
+      rgba(255, 255, 255, 0.42) 50%,
+      rgba(255, 186, 220, 0.14) 55%,
+      transparent 70%
+    ),
+    repeating-linear-gradient(
+      128deg,
+      rgba(255, 255, 255, 0) 0 2px,
+      rgba(255, 255, 255, 0.34) 2px 3px,
+      rgba(176, 220, 255, 0.12) 3px 4px,
+      rgba(255, 214, 232, 0.1) 4px 5px,
+      rgba(255, 255, 255, 0) 5px 8px
+    );
+  background-size: 100% 100%, 190% 190%, 100% 100%;
+  background-position: center, var(--shine-x, 50%) var(--shine-y, 50%), center;
+  transition: opacity 0.28s ease;
+}
+
+.playing-card.is-flipped .playing-card__shine {
+  opacity: 0.22;
+}
+
+.playing-card.is-flipped.is-shining .playing-card__shine {
+  opacity: 0.58;
+}
+
 .deck-restack {
   border: 0;
   background: transparent;
