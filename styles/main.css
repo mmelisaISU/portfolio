@@ -509,9 +509,23 @@ h2 {
   object-position: center;
 }
 
-.featured-card .frame.frame--contain img.deck-photo-fill {
+.featured-card .frame.frame--contain img.deck-photo-fill,
+.more-card .frame.frame--contain img.preview-fill {
   object-fit: cover;
   object-position: center;
+}
+
+.game-photos {
+  display: grid;
+  gap: 1.25rem;
+  padding: 2rem 0 3.5rem;
+}
+
+.game-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
 }
 
 .more-card .frame.frame--reload {
