@@ -509,6 +509,11 @@ h2 {
   object-position: center;
 }
 
+.featured-card .frame.frame--contain img.deck-photo-fill {
+  object-fit: cover;
+  object-position: center;
+}
+
 .more-card .frame.frame--reload {
   background: #0a0a0c;
 }
