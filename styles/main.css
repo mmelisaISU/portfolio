@@ -2061,6 +2061,27 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   cursor: pointer;
 }
 
+.deck-photos {
+  padding: 2.5rem 0 3.5rem;
+  background: #f3f1ec;
+}
+
+.deck-photos__grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.deck-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+html[data-theme="dark"] .deck-photos {
+  background: #161616;
+}
+
 html[data-theme="dark"] .deck-stage {
   background: #161616;
 }
