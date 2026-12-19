@@ -2075,6 +2075,7 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   margin: 0;
   color: #3f3f3f;
   font-style: italic;
+  text-align: center;
 }
 
 .deck-photos img {
