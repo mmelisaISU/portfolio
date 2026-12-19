@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="48.5" viewBox="0 0 56 48.5">
+  <polygon points="-14,0 0,-24.2485 14,0" fill="#7f9bb3" fill-opacity="0.22"/>
+  <polygon points="14,-24.2485 42,-24.2485 28,0" fill="#93adc2" fill-opacity="0.12"/>
+  <polygon points="42,0 56,-24.2485 70,0" fill="#6d8aa3" fill-opacity="0.22"/>
+  <polygon points="70,-24.2485 98,-24.2485 84,0" fill="#a7bfd0" fill-opacity="0.12"/>
+  <polygon points="-28,0 0,0 -14,24.2485" fill="#86a2b8" fill-opacity="0.12"/>
+  <polygon points="0,24.2485 14,0 28,24.2485" fill="#7593ab" fill-opacity="0.22"/>
+  <polygon points="28,0 56,0 42,24.2485" fill="#7f9bb3" fill-opacity="0.12"/>
+  <polygon points="56,24.2485 70,0 84,24.2485" fill="#93adc2" fill-opacity="0.22"/>
+  <polygon points="-14,48.497 0,24.2485 14,48.497" fill="#6d8aa3" fill-opacity="0.22"/>
+  <polygon points="14,24.2485 42,24.2485 28,48.497" fill="#a7bfd0" fill-opacity="0.12"/>
+  <polygon points="42,48.497 56,24.2485 70,48.497" fill="#86a2b8" fill-opacity="0.22"/>
+  <polygon points="70,24.2485 98,24.2485 84,48.497" fill="#7593ab" fill-opacity="0.12"/>
+  <polygon points="-28,48.497 0,48.497 -14,72.74549999999999" fill="#7f9bb3" fill-opacity="0.12"/>
+  <polygon points="0,72.74549999999999 14,48.497 28,72.74549999999999" fill="#93adc2" fill-opacity="0.22"/>
+  <polygon points="28,48.497 56,48.497 42,72.74549999999999" fill="#6d8aa3" fill-opacity="0.12"/>
+  <polygon points="56,72.74549999999999 70,48.497 84,72.74549999999999" fill="#a7bfd0" fill-opacity="0.22"/>
+</svg>

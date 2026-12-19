@@ -105,6 +105,7 @@ if (root) {
       card.innerHTML = `<span class="playing-card__inner">
         <img class="playing-card__back" src="../assets/deck-back.png" alt="" draggable="false" />
         <img class="playing-card__face" src="../assets/deck/${file}" alt="${label}" width="240" height="336" draggable="false" />
+        <span class="playing-card__facets" aria-hidden="true"></span>
         <span class="playing-card__shine" aria-hidden="true"></span>
       </span>`;
       root.appendChild(card);
@@ -140,8 +141,31 @@ if (root) {
 
   const dealtCards = () => [...root.querySelectorAll(".playing-card.is-dealt")];
 
+  const movingTimers = new WeakMap();
+
+  const clearMoving = (card) => {
+    card.classList.remove("is-moving");
+    const timer = movingTimers.get(card);
+    if (timer) window.clearTimeout(timer);
+    movingTimers.delete(card);
+  };
+
+  const markMoving = (card) => {
+    card.classList.add("is-moving");
+    const previous = movingTimers.get(card);
+    if (previous) window.clearTimeout(previous);
+    movingTimers.set(
+      card,
+      window.setTimeout(() => {
+        card.classList.remove("is-moving");
+        movingTimers.delete(card);
+      }, 280)
+    );
+  };
+
   const clearShine = (card) => {
     card.classList.remove("is-shining");
+    clearMoving(card);
   };
 
   const setShine = (card, clientX, clientY) => {
@@ -154,6 +178,7 @@ if (root) {
     card.style.setProperty("--shine-y", `${y}%`);
     card.style.setProperty("--shine-angle", `${118 + (x - 50) * 0.35}deg`);
     card.classList.add("is-shining");
+    markMoving(card);
   };
 
   const clearInspect = () => {
@@ -332,6 +357,7 @@ if (root) {
     ordered.forEach((card, index) => {
       card.getAnimations().forEach((item) => item.cancel());
       card.querySelector(".playing-card__inner")?.getAnimations().forEach((item) => item.cancel());
+      clearMoving(card);
       card.classList.remove("is-flipped", "is-dealt", "is-dealing", "is-turning", "is-inspected", "is-shining");
       card.dataset.order = String(index);
       card.style.transition = "";

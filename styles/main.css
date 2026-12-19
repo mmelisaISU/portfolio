@@ -2077,6 +2077,39 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   opacity: 0;
 }
 
+.playing-card__facets {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background-image: url("../assets/deck/triangles.svg?v=2");
+  background-size: 46px 39.8px;
+  background-repeat: repeat;
+  background-position: calc(var(--shine-x, 50%) * 0.1) calc(var(--shine-y, 50%) * 0.1);
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(
+    ellipse 40% 68% at 50% 50%,
+    transparent 0%,
+    transparent 74%,
+    rgba(0, 0, 0, 0.35) 88%,
+    #000 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 40% 68% at 50% 50%,
+    transparent 0%,
+    transparent 74%,
+    rgba(0, 0, 0, 0.35) 88%,
+    #000 100%
+  );
+  transition: opacity 0.18s ease;
+}
+
+.playing-card.is-flipped.is-moving .playing-card__facets {
+  opacity: 0.72;
+}
+
 .playing-card__shine {
   position: absolute;
   inset: 0;
