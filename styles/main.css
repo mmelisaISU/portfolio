@@ -2084,44 +2084,36 @@ html[data-theme="dark"] .case-slideshow--digipunch .case-slideshow__bar button {
   border-radius: inherit;
   pointer-events: none;
   opacity: 0;
-}
-
-.playing-card__shine::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: url("../assets/deck/chrome.svg?v=1");
-  background-size: 140px 140px;
-  background-repeat: repeat;
-  mix-blend-mode: multiply;
-  opacity: 0.42;
-}
-
-.playing-card__shine::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  opacity: 0;
-  background: linear-gradient(
-    128deg,
-    transparent 18%,
-    rgba(176, 208, 232, 0.14) 36%,
-    rgba(255, 255, 255, 0.4) 50%,
-    rgba(226, 240, 252, 0.2) 58%,
-    rgba(232, 204, 220, 0.12) 68%,
-    transparent 82%
-  );
+  mix-blend-mode: normal;
+  background:
+    radial-gradient(
+      72% 58% at var(--shine-x, 50%) var(--shine-y, 42%),
+      rgba(255, 255, 255, 0.55) 0%,
+      rgba(236, 246, 255, 0.28) 18%,
+      rgba(186, 226, 255, 0.16) 32%,
+      rgba(255, 214, 236, 0.12) 44%,
+      transparent 62%
+    ),
+    linear-gradient(
+      var(--shine-angle, 118deg),
+      transparent 30%,
+      rgba(150, 214, 255, 0.16) 45%,
+      rgba(255, 255, 255, 0.42) 50%,
+      rgba(255, 186, 220, 0.14) 55%,
+      transparent 70%
+    );
+  background-size: 100% 100%, 190% 190%;
+  background-position: center, var(--shine-x, 50%) var(--shine-y, 50%);
+  background-repeat: no-repeat;
   transition: opacity 0.28s ease;
 }
 
 .playing-card.is-flipped .playing-card__shine {
-  opacity: 1;
+  opacity: 0.22;
 }
 
-.playing-card.is-flipped.is-shining .playing-card__shine::after {
-  opacity: 1;
+.playing-card.is-flipped.is-shining .playing-card__shine {
+  opacity: 0.58;
 }
 
 .deck-restack {
